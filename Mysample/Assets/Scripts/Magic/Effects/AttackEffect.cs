@@ -1,3 +1,4 @@
+using Entities;
 using System;
 using UnityEngine;
 
@@ -10,7 +11,10 @@ namespace Magic.Effects
 
         public void Apply(IEffectable effectable)
         {
-            // Do something
+            if (effectable is IHealth health)
+            {
+                health.TakeDamage(m_damage);
+            }
         }
     }
 }
