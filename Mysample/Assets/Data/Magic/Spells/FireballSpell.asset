@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d4a24e6d2fc5a446a20eb724028a755, type: 3}
   m_Name: FireballSpell
   m_EditorClassIdentifier: Assembly-CSharp::Magic.Spells.Data.TargetSpellData
-  m_spellName: FireBall
-  m_visualEffect: {fileID: 0}
+  m_spellName: Fireball
+  m_visualEffect: {fileID: 1587250918974726, guid: e9e9458c34ca3044d87b5f69ebf36957, type: 3}
   m_combination: 00000000
   m_effects:
   - rid: 5751289422910062885
@@ -28,4 +28,5 @@ MonoBehaviour:
         m_damage: 25
     - rid: 5751289422910062895
       type: {class: HealEffect, ns: Magic.Effects, asm: Assembly-CSharp}
-      data: 
+      data:
+        m_heal: 0
